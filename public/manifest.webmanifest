@@ -1,0 +1,16 @@
+{
+  "name": "Market.MD",
+  "short_name": "Market.MD",
+  "description": "Magazin online din Moldova",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0b",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
